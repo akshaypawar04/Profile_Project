@@ -1,0 +1,12 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+<IfModule php_module>
+    php_flag display_errors Off
+    php_flag log_errors On
+</IfModule>
+<FilesMatch "(?i)(^\.|^composer\.(json|lock)$|^(header|footer|sidebar|slider|layout|package_form|package_list)\.php$|.*\.(sql|log|ini|env|bak|backup|old|orig|swp|tmp|dump|sqlite|db|md|cjs)$)">
+    Require all denied
+</FilesMatch>
+ErrorDocument 403 /Event-Management-System-master/error.php
+ErrorDocument 404 /Event-Management-System-master/error.php
+ErrorDocument 500 /Event-Management-System-master/error.php

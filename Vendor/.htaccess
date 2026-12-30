@@ -1,0 +1,7 @@
+# This is the authenticated vendor portal. Composer dependencies live in third_party/.
+Options -Indexes
+DirectoryIndex index.php
+# Let the empty directory basename reach DirectoryIndex. Deny all other non-portal files.
+<FilesMatch "(?i)^(?!(?:index|login|logout|services|profile|calendar|earnings|notifications)\.php$).+">
+    Require all denied
+</FilesMatch>

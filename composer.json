@@ -1,0 +1,16 @@
+{
+  "name": "classic-events/payment-gateway",
+  "description": "Razorpay test-mode integration for Classic Events",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.0",
+    "razorpay/razorpay": "^2.9.4"
+  },
+  "config": {
+    "vendor-dir": "third_party/vendor",
+    "allow-plugins": {}
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

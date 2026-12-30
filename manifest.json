@@ -1,0 +1,14 @@
+{
+  "name": "Classic Events",
+  "short_name": "Classic Events",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101112",
+  "theme_color": "#101112",
+  "description": "Premium event booking and management",
+  "icons": [
+    {"src":"images/logo.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"images/logo.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

@@ -1,0 +1,32 @@
+# Local credentials and environment configuration
+/.env
+/.env.*
+!/.env.example
+/private/
+*.ini
+
+# Runtime output and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+/cache/
+/tmp/
+/uploads/
+/images/uploads/
+
+# Installed dependencies and local tooling
+/third_party/vendor/
+/node_modules/
+/.vscode/
+
+# Private database snapshots
+/Database/*private*.sql
+/Database/*production*.sql
+/Database/*backup*.sql
+/Database/*.dump
+/Database/*.sql.gz
+/Database/classic_events.sql

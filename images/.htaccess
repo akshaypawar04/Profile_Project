@@ -1,0 +1,7 @@
+Options -Indexes -ExecCGI
+<FilesMatch "(?i)\.(?:ph[p0-9]*|phtml|pht|cgi|pl|shtml|html?|js|exe)(?:\.|$)">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+</IfModule>
